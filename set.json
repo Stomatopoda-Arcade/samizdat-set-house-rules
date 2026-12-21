@@ -1,0 +1,515 @@
+{
+  "$schema": "../../docs/set-format/set.schema.json",
+  "format": "samizdat-set",
+  "formatVersion": 1,
+  "id": "card-table.house-rules",
+  "version": "1.0.0",
+  "name": "House Rules",
+  "description": "Sixteen card games, sixteen characters. Each Character plays like the game it comes from: bid a contract, hit on 16, find the lady, call a bluff or break a rule nobody will explain. Four Characters and two Aces in every suit.",
+  "license": "CC-BY-SA-4.0",
+  "universe": {
+    "id": "card-table",
+    "name": "The Card Table",
+    "description": "Every game ever dealt from a standard deck, all at one table, all arguing over whose rules apply."
+  },
+  "characters": [
+    {
+      "id": "the-dummy",
+      "name": "The Dummy",
+      "suit": "spades",
+      "tags": ["bridge", "bidding"],
+      "flavor": "Lays every card on the table, then sits back and lets you do the work.",
+      "abilities": {
+        "tier1": {
+          "name": "Contract",
+          "text": "At the start of your Combat phase, bid at least 1 trick: how many of your Characters will deal damage to the opposing Leader this turn. If at least that many do, deal 1 damage to the opposing Leader for each trick you bid. If fewer do, your Leader loses 1 HP for each trick you fell short."
+        },
+        "tier2": {
+          "name": "Contract II",
+          "text": "If you make your bid, deal another 1 damage to the opposing Leader (1 per trick bid, plus 1 in total)."
+        },
+        "tier3": {
+          "name": "Contract III",
+          "text": "If you make your bid, deal another 1 damage to the opposing Leader (1 per trick bid, plus 2 in total)."
+        }
+      },
+      "leader": {
+        "name": "Dummy Hand",
+        "text": "Play with your hand face up on the table for the whole duel. Your Characters deal 1 extra damage."
+      }
+    },
+    {
+      "id": "ivan-the-fool",
+      "name": "Ivan the Fool",
+      "suit": "spades",
+      "tags": ["durak", "defender"],
+      "flavor": "Lost every hand and still married the princess.",
+      "abilities": {
+        "tier1": {
+          "name": "Cover It",
+          "text": "When an opposing Character attacks, you may exhaust Ivan the Fool and lay a number card from your hand face up. Your opponent must cover it with a higher number card of the same suit from their hand, or with any Spade if yours isn't a Spade. If they can't or won't, prevent the first 1 damage that attacker deals this combat. Then each player puts the card they laid on the bottom of their own deck."
+        },
+        "tier2": {
+          "name": "Cover It II",
+          "text": "If your opponent doesn't cover your card, prevent another 1 damage that attacker deals this combat (2 in total)."
+        },
+        "tier3": {
+          "name": "Cover It III",
+          "text": "If your opponent doesn't cover your card, prevent another 1 damage that attacker deals this combat (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Left Holding the Cards",
+        "text": "At the start of your turn, if your opponent has more cards in hand than you, their Leader loses 1 HP."
+      }
+    },
+    {
+      "id": "klondike-kid",
+      "name": "The Klondike Kid",
+      "suit": "spades",
+      "tags": ["solitaire", "loner"],
+      "flavor": "Deals himself in every night. Loses to himself every night.",
+      "abilities": {
+        "tier1": {
+          "name": "Build the Foundation",
+          "text": "Keep each of your Energy rows in the order played, newest on top. When you play an Energy card exactly one rank above the top card already in that row (an Ace counts as 1), draw a card."
+        },
+        "tier2": {
+          "name": "Build the Foundation II",
+          "text": "When you play an Energy card exactly one rank above the top card already in that row, draw another card (2 in total)."
+        },
+        "tier3": {
+          "name": "Build the Foundation III",
+          "text": "When you play an Energy card exactly one rank above the top card already in that row, draw another card (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Patience",
+        "text": "At the start of your turn, if none of your Characters attacked during your last turn, draw a card."
+      }
+    },
+    {
+      "id": "straight-face-sal",
+      "name": "Straight-Face Sal",
+      "suit": "spades",
+      "tags": ["bullshit", "bluff"],
+      "flavor": "Four Kings. Swear on my mother.",
+      "abilities": {
+        "tier1": {
+          "name": "It's a Spade",
+          "text": "When Straight-Face Sal attacks, put a card from your hand face down and say \"It's a Spade.\" Your opponent may turn it over. If they catch you lying, Sal deals no damage this combat. Otherwise Sal deals 1 extra damage this combat, and if they turned over a real Spade, their Leader also loses 1 HP. Then put the card on the bottom of your deck."
+        },
+        "tier2": {
+          "name": "It's a Spade II",
+          "text": "If you aren't caught lying, Sal deals another 1 extra damage this combat (2 in total)."
+        },
+        "tier3": {
+          "name": "It's a Spade III",
+          "text": "If you aren't caught lying, Sal deals another 1 extra damage this combat (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Call My Bluff",
+        "text": "As your Energy action, you may play a card from your hand face down and crosswise in any Energy row, naming a number rank. It counts as a number card of that rank and that row's suit, but can't be used to recruit. Your opponent may turn it over: if you lied, put it on the bottom of your deck and your Leader loses 2 HP; if you told the truth, their Leader loses 2 HP."
+      }
+    },
+    {
+      "id": "captain-got-any",
+      "name": "Captain Got-Any",
+      "suit": "hearts",
+      "tags": ["go fish", "sailor"],
+      "flavor": "Got any sevens? No? Then I'll take your Leader.",
+      "abilities": {
+        "tier1": {
+          "name": "Got Any?",
+          "text": "When Captain Got-Any deals damage to the opposing Leader, your opponent names a card rank. If you have a card of that rank in your hand, you may reveal it and play it right away, as in your Main phase, without using an action."
+        },
+        "tier2": {
+          "name": "Got Any? II",
+          "text": "Your opponent names another rank (2 in total). You may play one card for each rank named."
+        },
+        "tier3": {
+          "name": "Got Any? III",
+          "text": "Your opponent names another rank (3 in total). You may play one card for each rank named."
+        }
+      },
+      "leader": {
+        "name": "Catch of the Day",
+        "text": "When one of your Characters deals damage to the opposing Leader, draw a card."
+      }
+    },
+    {
+      "id": "lady-leftover",
+      "name": "Lady Leftover",
+      "suit": "hearts",
+      "tags": ["old maid", "queen"],
+      "flavor": "Everyone else found a partner.",
+      "abilities": {
+        "tier1": {
+          "name": "Pick a Card",
+          "text": "When Lady Leftover deals damage to the opposing Leader, take a card at random from your opponent's hand without looking, and reveal it. If you have a card of the same rank in your hand, reveal it too: your opponent shuffles their card into their deck. Otherwise, give it back."
+        },
+        "tier2": {
+          "name": "Pick a Card II",
+          "text": "When Lady Leftover deals damage to the opposing Leader, take another card at random (2 in total)."
+        },
+        "tier3": {
+          "name": "Pick a Card III",
+          "text": "When Lady Leftover deals damage to the opposing Leader, take another card at random (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Stuck with Her",
+        "text": "When your opponent plays a Queen, their Leader loses 1 HP."
+      }
+    },
+    {
+      "id": "sterling-snatcher",
+      "name": "Sterling Snatcher",
+      "suit": "hearts",
+      "tags": ["spoons", "thief"],
+      "flavor": "There is always one fewer spoon than you'd like.",
+      "abilities": {
+        "tier1": {
+          "name": "Pass It Left",
+          "text": "When you play an Energy card in Hearts, you may put a card from your hand on the bottom of your deck, then draw a card."
+        },
+        "tier2": {
+          "name": "Pass It Left II",
+          "text": "When you play an Energy card in Hearts, you may do this another time (2 in total)."
+        },
+        "tier3": {
+          "name": "Pass It Left III",
+          "text": "When you play an Energy card in Hearts, you may do this another time (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Four of a Kind",
+        "text": "When you play an Energy card and all four cards of its rank are then in your Energy rows, deal 4 damage to the opposing Leader."
+      }
+    },
+    {
+      "id": "loco-ocho",
+      "name": "Loco Ocho",
+      "suit": "hearts",
+      "tags": ["crazy eights", "wild"],
+      "flavor": "Changes the suit, changes the subject, changes the rules.",
+      "abilities": {
+        "tier1": {
+          "name": "Crazy Eight",
+          "text": "When you play an 8 as Energy, draw a card and Loco Ocho deals 1 extra damage this turn."
+        },
+        "tier2": {
+          "name": "Crazy Eight II",
+          "text": "When you play an 8 as Energy, draw another card and Loco Ocho deals another 1 extra damage this turn (2 of each in total)."
+        },
+        "tier3": {
+          "name": "Crazy Eight III",
+          "text": "When you play an 8 as Energy, draw another card and Loco Ocho deals another 1 extra damage this turn (3 of each in total)."
+        }
+      },
+      "leader": {
+        "name": "Eights Are Wild",
+        "text": "You may play your 8s as Energy in any suit's column. An 8 in another suit's column counts as a card of that suit."
+      }
+    },
+    {
+      "id": "river-queen",
+      "name": "The River Queen",
+      "suit": "diamonds",
+      "tags": ["poker", "gambler"],
+      "flavor": "She has never once shown her cards.",
+      "abilities": {
+        "tier1": {
+          "name": "All In",
+          "text": "When the River Queen attacks, you may bet 1 HP. If she deals damage to the opposing Leader this combat, she deals 2 extra damage for each HP you bet. If she is blocked, your Leader loses the HP you bet."
+        },
+        "tier2": {
+          "name": "All In II",
+          "text": "When the River Queen attacks, you may bet another 1 HP (up to 2 in total)."
+        },
+        "tier3": {
+          "name": "All In III",
+          "text": "When the River Queen attacks, you may bet another 1 HP (up to 3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Full House",
+        "text": "You may recruit with a full house: 5 number cards, 3 of one rank and 2 of another. If you do, search for two face cards of any suits instead of one."
+      }
+    },
+    {
+      "id": "card-counter",
+      "name": "The Card Counter",
+      "suit": "diamonds",
+      "tags": ["blackjack", "gambler"],
+      "flavor": "He isn't cheating. He's just paying attention.",
+      "abilities": {
+        "tier1": {
+          "name": "Hit Me",
+          "text": "When the Card Counter attacks, turn over cards from the top of your deck one at a time until you stand. Number cards count their rank, face cards 10 and Aces 1 or 11. If you stand at 21 or less, the Card Counter deals 1 extra damage this combat for each card turned over. Over 21 is a bust: it deals no damage this combat. Then put the cards on the bottom of your deck."
+        },
+        "tier2": {
+          "name": "Hit Me II",
+          "text": "If you stand at 21 or less, the Card Counter deals another 1 extra damage this combat (1 per card, plus 1 in total)."
+        },
+        "tier3": {
+          "name": "Hit Me III",
+          "text": "If you stand at 21 or less, the Card Counter deals another 1 extra damage this combat (1 per card, plus 2 in total)."
+        }
+      },
+      "leader": {
+        "name": "Natural Twenty-One",
+        "text": "When you play an Ace and a Jack in the same turn, deal 2 damage to the opposing Leader, or 4 if both are black (Spades or Clubs)."
+      }
+    },
+    {
+      "id": "natural-nine",
+      "name": "Natural Nine",
+      "suit": "diamonds",
+      "tags": ["baccarat", "gambler"],
+      "flavor": "Tuxedo, no expression, nine every time.",
+      "abilities": {
+        "tier1": {
+          "name": "Punto",
+          "text": "Add up the ranks of the Energy cards in Natural Nine's column (Aces count 1, 10s count 0) and keep only the last digit. While it is 8 or 9, Natural Nine deals 1 extra damage."
+        },
+        "tier2": {
+          "name": "Punto II",
+          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (2 in total)."
+        },
+        "tier3": {
+          "name": "Punto III",
+          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Banco",
+        "text": "At the start of your turn, you and your opponent each turn over the top 2 cards of your own deck and score them: face cards and 10s count 0, Aces 1, keep only the last digit of the total. If your score is higher, deal 1 damage to the opposing Leader, or 2 if you scored 8 or 9. Then both players put those cards on the bottom of their decks."
+      }
+    },
+    {
+      "id": "lady-vanish",
+      "name": "Lady Vanish",
+      "suit": "diamonds",
+      "tags": ["three card monte", "hustler", "queen"],
+      "flavor": "Keep your eye on the lady. She isn't keeping hers on you.",
+      "abilities": {
+        "tier1": {
+          "name": "Find the Lady",
+          "text": "When Lady Vanish attacks, show your opponent one card from your hand, the lady. Mix it face down with two other cards from your hand and lay the three out in a row. Your opponent points to one. If they miss the lady, Lady Vanish can't be blocked this combat. Then return the cards to your hand."
+        },
+        "tier2": {
+          "name": "Find the Lady II",
+          "text": "If your opponent misses the lady, Lady Vanish also deals 1 extra damage this combat."
+        },
+        "tier3": {
+          "name": "Find the Lady III",
+          "text": "If your opponent misses the lady, Lady Vanish deals another 1 extra damage this combat (2 in total)."
+        }
+      },
+      "leader": {
+        "name": "Switcheroo",
+        "text": "Once per turn, after blockers are declared, you may move one of your blocking Characters to block a different attacker."
+      }
+    },
+    {
+      "id": "der-alte",
+      "name": "Der Alte",
+      "suit": "clubs",
+      "tags": ["skat", "jack"],
+      "flavor": "The oldest Jack at the table, and still the highest trump.",
+      "abilities": {
+        "tier1": {
+          "name": "With Matadors",
+          "text": "Der Alte deals 1 extra damage while you have at least 1 Jack among your Characters' face cards."
+        },
+        "tier2": {
+          "name": "With Matadors II",
+          "text": "Der Alte deals another 1 extra damage while you have at least 2 Jacks among your Characters' face cards (2 in total)."
+        },
+        "tier3": {
+          "name": "With Matadors III",
+          "text": "Der Alte deals another 1 extra damage while you have at least 3 Jacks among your Characters' face cards (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "The Skat",
+        "text": "After your opening hand and any mulligan, set the top 2 cards of your deck aside face down: the skat. Once per duel, in your Main phase, you may take the skat into your hand, then put 2 cards from your hand on the bottom of your deck."
+      }
+    },
+    {
+      "id": "deadwood-dot",
+      "name": "Deadwood Dot",
+      "suit": "clubs",
+      "tags": ["gin rummy", "meld"],
+      "flavor": "Knocks once. Never waits to be let in.",
+      "abilities": {
+        "tier1": {
+          "name": "Lay It Down",
+          "text": "When you recruit, deal 1 damage to the opposing Leader."
+        },
+        "tier2": {
+          "name": "Lay It Down II",
+          "text": "When you recruit, deal another 1 damage to the opposing Leader (2 in total)."
+        },
+        "tier3": {
+          "name": "Lay It Down III",
+          "text": "When you recruit, deal another 1 damage to the opposing Leader (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Going Out",
+        "text": "Once per turn, in your Main phase, you may reveal your hand. If it has at least 3 cards and every card is part of a meld (3 or more of one rank, or 3 or more of one suit in a row), deal 3 damage to the opposing Leader, then shuffle one of those melds into your deck."
+      }
+    },
+    {
+      "id": "nonna-settebello",
+      "name": "Nonna Settebello",
+      "suit": "clubs",
+      "tags": ["scopa", "sweeper"],
+      "flavor": "Sweeps the kitchen, sweeps the table, sweeps your wallet.",
+      "abilities": {
+        "tier1": {
+          "name": "Capture",
+          "text": "When you play a number card as Energy, if its rank equals the rank of one of your opponent's number Energy cards, or the sum of two of them, Nonna Settebello deals 1 extra damage this turn."
+        },
+        "tier2": {
+          "name": "Capture II",
+          "text": "When you make a capture, Nonna Settebello deals another 1 extra damage this turn (2 in total)."
+        },
+        "tier3": {
+          "name": "Capture III",
+          "text": "When you make a capture, Nonna Settebello deals another 1 extra damage this turn (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Sweep the Table",
+        "text": "When your opponent's last Character in play is defeated during your turn, deal 2 damage to the opposing Leader, or 4 if the 7 of Diamonds (the settebello) is in one of your Energy rows."
+      }
+    },
+    {
+      "id": "silent-chair",
+      "name": "The Silent Chair",
+      "suit": "clubs",
+      "tags": ["mao", "rules"],
+      "flavor": "Never explains. Never forgets.",
+      "abilities": {
+        "tier1": {
+          "name": "Secret Rule",
+          "text": "When the Silent Chair is summoned, put a number card from your hand face down beside it without showing it: its rank is the secret rule. When your opponent plays a card of that rank, say \"Penalty\" and nothing more: their Leader loses 1 HP. When the Silent Chair is defeated, reveal the card and shuffle it into your deck."
+        },
+        "tier2": {
+          "name": "Secret Rule II",
+          "text": "When your opponent breaks the secret rule, their Leader loses another 1 HP (2 in total)."
+        },
+        "tier3": {
+          "name": "Secret Rule III",
+          "text": "When your opponent breaks the secret rule, their Leader loses another 1 HP (3 in total)."
+        }
+      },
+      "leader": {
+        "name": "Have a Nice Day",
+        "text": "When your opponent plays a 7 without saying \"Have a nice day\", their Leader loses 1 HP. Don't remind them."
+      }
+    }
+  ],
+  "aces": [
+    {
+      "id": "grand-slam",
+      "name": "Grand Slam",
+      "suit": "spades",
+      "timing": "Your Main Phase.",
+      "effect": {
+        "name": "All Thirteen Tricks",
+        "text": "Your Characters deal 1 extra damage this turn. If you have a Character in all four columns, they deal 2 extra damage this turn instead."
+      },
+      "tags": ["bridge"],
+      "flavor": "Seven no-trump, doubled, redoubled."
+    },
+    {
+      "id": "trump-card",
+      "name": "Trump Card",
+      "suit": "spades",
+      "timing": "After blockers are declared.",
+      "effect": {
+        "name": "Beats Everything",
+        "text": "Choose one of your blocking Characters. Until end of combat, it gets +1 Defense and deals 2 extra damage."
+      },
+      "tags": ["durak"],
+      "flavor": "Whatever you lead, I have a higher one."
+    },
+    {
+      "id": "cast-a-line",
+      "name": "Cast a Line",
+      "suit": "hearts",
+      "timing": "Your Main Phase.",
+      "effect": {
+        "name": "Any Sevens?",
+        "text": "Name a number rank from 2 to 10. Search your deck for up to two cards of that rank, reveal them and put them in your hand, then shuffle your deck."
+      },
+      "tags": ["go fish"],
+      "flavor": "Bait, wait, and ask nicely."
+    },
+    {
+      "id": "reversal",
+      "name": "Reversal",
+      "suit": "hearts",
+      "timing": "When an opposing Character attacks.",
+      "effect": {
+        "name": "Play Goes the Other Way",
+        "text": "Choose an attacking Character. If it isn't blocked, prevent the damage it would deal to your Leader this combat, and your opponent's Leader loses 1 HP instead."
+      },
+      "tags": ["crazy eights"],
+      "flavor": "House rule: Aces reverse."
+    },
+    {
+      "id": "double-down",
+      "name": "Double Down",
+      "suit": "diamonds",
+      "timing": "Your Main Phase.",
+      "effect": {
+        "name": "One More Card",
+        "text": "Draw a card. Choose one of your Characters: it deals 2 extra damage this turn."
+      },
+      "tags": ["blackjack"],
+      "flavor": "Eleven showing. Push it all in."
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "suit": "diamonds",
+      "timing": "When an opposing Character attacks.",
+      "effect": {
+        "name": "Dealer Shows an Ace",
+        "text": "Prevent the first 3 damage dealt to your Leader this combat."
+      },
+      "tags": ["blackjack"],
+      "flavor": "A bad bet, right up until it isn't."
+    },
+    {
+      "id": "misdeal",
+      "name": "Misdeal",
+      "suit": "clubs",
+      "timing": "Your Main Phase.",
+      "effect": {
+        "name": "Throw It In",
+        "text": "Shuffle your hand into your deck, then draw that many cards plus one."
+      },
+      "tags": ["skat"],
+      "flavor": "Nobody saw that. Deal again."
+    },
+    {
+      "id": "point-of-order",
+      "name": "Point of Order",
+      "suit": "clubs",
+      "timing": "When an opposing Character attacks.",
+      "effect": {
+        "name": "Penalty",
+        "text": "Choose an attacking Character. It gets -2 Attack until end of combat."
+      },
+      "tags": ["mao"],
+      "flavor": "You know what you did."
+    }
+  ]
+}
