@@ -2,9 +2,9 @@
 
 Sixteen card games, sixteen characters. Each Character plays like the game it comes from: bid a contract, hit on 16, find the lady, call a bluff or break a rule nobody will explain. Four Characters and two Aces in every suit.
 
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **Universe:** The Card Table
-- **Content hash:** d647154d4050
+- **Content hash:** 054f312fc45d
 - **License:** CC-BY-SA-4.0
 
 ## ♠ Spades

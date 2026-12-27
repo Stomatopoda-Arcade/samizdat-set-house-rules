@@ -3,7 +3,7 @@
   "format": "samizdat-set",
   "formatVersion": 1,
   "id": "card-table.house-rules",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "House Rules",
   "description": "Sixteen card games, sixteen characters. Each Character plays like the game it comes from: bid a contract, hit on 16, find the lady, call a bluff or break a rule nobody will explain. Four Characters and two Aces in every suit.",
   "license": "CC-BY-SA-4.0",
@@ -47,7 +47,7 @@
       "abilities": {
         "tier1": {
           "name": "Cover It",
-          "text": "When an opposing Character attacks, you may exhaust Ivan the Fool and lay a number card from your hand face up. Your opponent must cover it with a higher number card of the same suit from their hand, or with any Spade if yours isn't a Spade. If they can't or won't, prevent the first 1 damage that attacker deals this combat. Then each player puts the card they laid on the bottom of their own deck."
+          "text": "When an opposing Character attacks, you may exhaust Ivan the Fool and lay a number card from your hand face up. Your opponent must cover it with a higher number card of the same suit from their hand, or with any Spade if yours isn't a Spade. If they can't or won't, prevent the first 1 damage that attacker deals this combat. Then each player returns the card they laid to their hand."
         },
         "tier2": {
           "name": "Cover It II",
@@ -97,15 +97,15 @@
       "abilities": {
         "tier1": {
           "name": "It's a Spade",
-          "text": "When Straight-Face Sal attacks, put a card from your hand face down and say \"It's a Spade.\" Your opponent may turn it over. If they catch you lying, Sal deals no damage this combat. Otherwise Sal deals 1 extra damage this combat, and if they turned over a real Spade, their Leader also loses 1 HP. Then put the card on the bottom of your deck."
+          "text": "When Straight-Face Sal attacks, you may put a card from your hand face down and say \"It's a Spade.\" Your opponent may turn it over. If they catch you lying, Sal deals no damage this combat. Otherwise Sal deals 1 extra damage this combat, and if they turned over a real Spade, their Leader also loses 1 HP. Then return the card to your hand."
         },
         "tier2": {
           "name": "It's a Spade II",
-          "text": "If you aren't caught lying, Sal deals another 1 extra damage this combat (2 in total)."
+          "text": "If you put a card down and aren't caught lying, Sal deals another 1 extra damage this combat (2 in total)."
         },
         "tier3": {
           "name": "It's a Spade III",
-          "text": "If you aren't caught lying, Sal deals another 1 extra damage this combat (3 in total)."
+          "text": "If you put a card down and aren't caught lying, Sal deals another 1 extra damage this combat (3 in total)."
         }
       },
       "leader": {
@@ -135,7 +135,7 @@
       },
       "leader": {
         "name": "Catch of the Day",
-        "text": "When one of your Characters deals damage to the opposing Leader, draw a card."
+        "text": "Once per turn, when one of your Characters deals damage to the opposing Leader, draw a card."
       }
     },
     {
@@ -272,15 +272,15 @@
       "abilities": {
         "tier1": {
           "name": "Punto",
-          "text": "Add up the ranks of the Energy cards in Natural Nine's column (Aces count 1, 10s count 0) and keep only the last digit. While it is 8 or 9, Natural Nine deals 1 extra damage."
+          "text": "Add up the ranks of the Energy cards in Natural Nine's column (Aces count 1, 10s count 0) and keep only the last digit. While it is 8 or 9, Natural Nine deals 2 extra damage."
         },
         "tier2": {
           "name": "Punto II",
-          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (2 in total)."
+          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (3 in total)."
         },
         "tier3": {
           "name": "Punto III",
-          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (3 in total)."
+          "text": "While that last digit is 8 or 9, Natural Nine deals another 1 extra damage (4 in total)."
         }
       },
       "leader": {
@@ -297,7 +297,7 @@
       "abilities": {
         "tier1": {
           "name": "Find the Lady",
-          "text": "When Lady Vanish attacks, show your opponent one card from your hand, the lady. Mix it face down with two other cards from your hand and lay the three out in a row. Your opponent points to one. If they miss the lady, Lady Vanish can't be blocked this combat. Then return the cards to your hand."
+          "text": "When Lady Vanish attacks, if you have at least 3 cards in your hand, you may show your opponent one of them, the lady. Mix it face down with two other cards from your hand and lay the three out in a row. Your opponent points to one. If they miss the lady, Lady Vanish can't be blocked this combat. Then return the cards to your hand."
         },
         "tier2": {
           "name": "Find the Lady II",
@@ -310,7 +310,7 @@
       },
       "leader": {
         "name": "Switcheroo",
-        "text": "Once per turn, after blockers are declared, you may move one of your blocking Characters to block a different attacker."
+        "text": "Once per turn, when an opposing Character attacks, you may swap your Joker with one of your Characters, even an exhausted one. This combat, your Joker can block in its place, with that Character's total Attack and Defense but none of its abilities. The Joker can't be defeated: instead, your Leader loses 1 HP for each damage it takes beyond its Defense. At end of combat, swap them back."
       }
     },
     {
@@ -322,20 +322,20 @@
       "abilities": {
         "tier1": {
           "name": "With Matadors",
-          "text": "Der Alte deals 1 extra damage while you have at least 1 Jack among your Characters' face cards."
+          "text": "Der Alte deals 1 extra damage for each Jack among your Characters' face cards."
         },
         "tier2": {
           "name": "With Matadors II",
-          "text": "Der Alte deals another 1 extra damage while you have at least 2 Jacks among your Characters' face cards (2 in total)."
+          "text": "While you have at least 1 Jack among your Characters' face cards, Der Alte deals another 1 extra damage (1 per Jack, plus 1 in total)."
         },
         "tier3": {
           "name": "With Matadors III",
-          "text": "Der Alte deals another 1 extra damage while you have at least 3 Jacks among your Characters' face cards (3 in total)."
+          "text": "While you have at least 1 Jack among your Characters' face cards, Der Alte deals another 1 extra damage (1 per Jack, plus 2 in total)."
         }
       },
       "leader": {
         "name": "The Skat",
-        "text": "After your opening hand and any mulligan, set the top 2 cards of your deck aside face down: the skat. Once per duel, in your Main phase, you may take the skat into your hand, then put 2 cards from your hand on the bottom of your deck."
+        "text": "After your opening hand and any mulligan, set the top 2 cards of your deck aside face down: the skat. You may look at it at any time. As your Energy action, you may put 1 card from the skat into your hand and shuffle the other into your deck, then set the top 2 cards of your deck aside as a new skat. This doesn't count as playing an Energy card."
       }
     },
     {
@@ -372,7 +372,7 @@
       "abilities": {
         "tier1": {
           "name": "Capture",
-          "text": "When you play a number card as Energy, if its rank equals the rank of one of your opponent's number Energy cards, or the sum of two of them, Nonna Settebello deals 1 extra damage this turn."
+          "text": "When you play a number card as Energy, if its rank equals the rank of one of your opponent's Energy cards, or the sum of two of them, Nonna Settebello deals 1 extra damage this turn. Your opponent's face-up Aces count as 1, and their face-down Aces don't count. Playing an Ace yourself never makes a capture."
         },
         "tier2": {
           "name": "Capture II",
